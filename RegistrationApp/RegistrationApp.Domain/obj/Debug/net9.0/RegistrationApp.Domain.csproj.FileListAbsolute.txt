@@ -1,0 +1,13 @@
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\bin\Debug\net9.0\RegistrationApp.Domain.deps.json
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\bin\Debug\net9.0\RegistrationApp.Domain.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\bin\Debug\net9.0\RegistrationApp.Domain.pdb
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.AssemblyInfo.cs
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\refint\RegistrationApp.Domain.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.pdb
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\ref\RegistrationApp.Domain.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\bin\Debug\net9.0\RegistrationApp.Domain.runtimeconfig.json
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.Domain\obj\Debug\net9.0\RegistrationApp.Domain.genruntimeconfig.cache

@@ -1,0 +1,202 @@
+/* ─────────────────────────────────────────────────────────────
+   components.css — reusable form component styles
+───────────────────────────────────────────────────────────── */
+
+/* ── Field Wrapper ─────────────────────────────────────── */
+.field-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* ── Label ─────────────────────────────────────────────── */
+.field-label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-navy-700);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.field-label .required-star {
+  color: var(--color-error);
+  font-size: var(--font-size-sm);
+}
+
+/* ── Input Base ─────────────────────────────────────────── */
+.field-input {
+  width: 100%;
+  padding: 0.6875rem var(--space-4);
+  border: 1.5px solid var(--color-slate-300);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  color: var(--color-navy);
+  background: #fff;
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.field-input::placeholder {
+  color: var(--color-slate-400);
+  font-weight: 400;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: var(--shadow-blue);
+}
+
+.field-input:hover:not(:focus):not(.field-input--error) {
+  border-color: var(--color-slate-400);
+}
+
+.field-input--error {
+  border-color: var(--color-error);
+  background: #fff8f8;
+}
+
+.field-input--error:focus {
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.2);
+}
+
+/* ── Password wrapper (has show/hide icon) ─────────────── */
+.field-input-wrapper {
+  position: relative;
+}
+
+.field-input-wrapper .field-input {
+  padding-right: 2.75rem;
+}
+
+.field-toggle-btn {
+  position: absolute;
+  right: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-slate-400);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  transition: color var(--transition-fast);
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+}
+
+.field-toggle-btn:hover {
+  color: var(--color-navy-600);
+}
+
+/* ── Error message ─────────────────────────────────────── */
+.field-error {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-xs);
+  color: var(--color-error);
+  animation: slideIn 0.15s ease;
+}
+
+.field-error svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Select ─────────────────────────────────────────────── */
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid var(--color-slate-400);
+  pointer-events: none;
+}
+
+.field-select {
+  width: 100%;
+  padding: 0.6875rem 2.5rem 0.6875rem var(--space-4);
+  border: 1.5px solid var(--color-slate-300);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  color: var(--color-navy);
+  background: #fff;
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.field-select:focus {
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: var(--shadow-blue);
+}
+
+.field-select--error {
+  border-color: var(--color-error);
+  background: #fff8f8;
+}
+
+.field-select:invalid,
+.field-select--placeholder {
+  color: var(--color-slate-400);
+}
+
+/* ── Password Strength Bar ─────────────────────────────── */
+.strength-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+}
+
+.strength-bar-segments {
+  display: flex;
+  gap: 4px;
+}
+
+.strength-bar-segment {
+  flex: 1;
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--color-slate-200);
+  transition: background var(--transition-base);
+}
+
+.strength-bar-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.strength-bar-label {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  transition: color var(--transition-base);
+}
+
+.strength-bar-hint {
+  font-size: 10px;
+  color: var(--color-slate-400);
+}

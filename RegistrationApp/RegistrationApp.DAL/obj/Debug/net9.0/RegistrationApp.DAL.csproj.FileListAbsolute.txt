@@ -1,0 +1,17 @@
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\bin\Debug\net9.0\RegistrationApp.DAL.deps.json
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\bin\Debug\net9.0\RegistrationApp.DAL.runtimeconfig.json
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\bin\Debug\net9.0\RegistrationApp.DAL.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\bin\Debug\net9.0\RegistrationApp.DAL.pdb
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\bin\Debug\net9.0\RegistrationApp.Domain.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\bin\Debug\net9.0\RegistrationApp.Domain.pdb
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.AssemblyInfo.cs
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\Registra.8420962F.Up2Date
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\refint\RegistrationApp.DAL.dll
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.pdb
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\RegistrationApp.DAL.genruntimeconfig.cache
+C:\Users\HP\Downloads\RegistrationApp-FullStack\RegistrationApp\RegistrationApp.DAL\obj\Debug\net9.0\ref\RegistrationApp.DAL.dll

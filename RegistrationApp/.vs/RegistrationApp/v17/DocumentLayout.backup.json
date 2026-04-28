@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.bal\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|solutionrelative:registrationapp.bal\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.bal\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|solutionrelative:registrationapp.bal\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|RegistrationApp.DAL\\RegistrationApp.DAL.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.dal\\registerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|RegistrationApp.DAL\\RegistrationApp.DAL.csproj|solutionrelative:registrationapp.dal\\registerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|RegistrationApp.Domain\\RegistrationApp.Domain.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|RegistrationApp.Domain\\RegistrationApp.Domain.csproj|solutionrelative:registrationapp.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|RegistrationApp.Server\\RegistrationApp.Server.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|RegistrationApp.Server\\RegistrationApp.Server.csproj|solutionrelative:registrationapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|RegistrationApp.Server\\RegistrationApp.Server.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.server\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|RegistrationApp.Server\\RegistrationApp.Server.csproj|solutionrelative:registrationapp.server\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.bal\\mappings\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|solutionrelative:registrationapp.bal\\mappings\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|c:\\users\\hp\\downloads\\registrationapp-fullstack\\registrationapp\\registrationapp.bal\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|RegistrationApp.BAL\\RegistrationApp.BAL.csproj|solutionrelative:registrationapp.bal\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterValidator.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\Validators\\RegisterValidator.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.BAL\\Validators\\RegisterValidator.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\Validators\\RegisterValidator.cs",
+              "RelativeToolTip": "RegistrationApp.BAL\\Validators\\RegisterValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:50:50.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.Server\\Program.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.Server\\Program.cs",
+              "RelativeToolTip": "RegistrationApp.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:44:27.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.DAL\\RegisterDbContext.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.DAL\\RegisterDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.DAL\\RegisterDbContext.cs",
+              "RelativeToolTip": "RegistrationApp.DAL\\RegisterDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:42:35.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.Server\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.Server\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.Server\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "RegistrationApp.Server\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:23:12.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\Mappings\\UserMappingProfile.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.BAL\\Mappings\\UserMappingProfile.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\Mappings\\UserMappingProfile.cs",
+              "RelativeToolTip": "RegistrationApp.BAL\\Mappings\\UserMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:22:26.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.BAL\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\Services\\UserService.cs",
+              "RelativeToolTip": "RegistrationApp.BAL\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:18:49.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.BAL\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.BAL\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "RegistrationApp.BAL\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:18:34.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.Domain\\User.cs",
+              "RelativeDocumentMoniker": "RegistrationApp.Domain\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\RegistrationApp-FullStack\\RegistrationApp\\RegistrationApp.Domain\\User.cs",
+              "RelativeToolTip": "RegistrationApp.Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:18:11.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
